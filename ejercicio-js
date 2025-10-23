@@ -1,0 +1,183 @@
+console.log("sena");
+console.log("Comercio");
+console.log("   #");
+console.log("  ###");
+console.log(" ######");
+console.log("########");
+console.log("   ##");
+
+// Variables
+var nombre = "Juan David";
+let casa = "ropa";
+const PI = 3.1416; 
+
+let cajaDeBreiner = "carro";
+console.log(cajaDeBreiner);
+
+//errores de sintaxis
+/*let 1nombre = "Ana";
+let c="2562";
+let c-sena="adso";
+let caja de ana = "moto";
+let cda = "Mani2";*/
+
+//Lo que si se puede
+let caja_de_JOHAN = "casa";
+let caja_de_JOHAN01 = "moto";
+let IdUsuario = 12345;
+let Id_usuario = 12345;
+
+// operadores
+/* + , - , * , / , % , ++ , -- , = , == , === , != , !== , > , < , >= , <= , && , || , ! */
+let suma = 8 + 2;
+console.log(suma);
+let resta = 10 - 5;
+console.log(resta);
+let multiplicacion = 5 * 3;
+console.log(multiplicacion);
+let division = 10 / 2;
+console.log(division);
+let exponente = 2 ** 3;
+console.log(exponente);
+let exponencial = Math.pow(2, 3);
+console.log(exponencial);
+
+// Tipos de datos
+let nombre_persona = "Ana"; // String
+let fecha_Reporte = new Date("2025-10-16"); // date
+let pregunta = true; // boolean
+let variable; // undefined
+let variable_nula = null; // valor nulo
+
+// prueba presentación
+console.log(typeof 42); // Muestra: "number" 
+console.log(typeof "web"); // Muestra: "string" 
+console.log(typeof {}); // Muestra: "object"
+
+// object
+const aprendiz = {
+    nombre: "ANIGE AZA",
+    edad: 18,
+    tipo_sede: "Centro",
+    saludar: function() {
+        console.log("Hola, mi nombre es " + this.nombre);
+    }
+};
+console.log(aprendiz.nombre);
+aprendiz.saludar();
+
+let frutas ="manzana, pera, uva, mango";
+console.log(division);
+console.log(frutas);
+
+let numeros = [10, 20, 30, 40, 50];
+// 4. Función básica//
+
+function multiplicar(x, y) {
+  return x * y;
+}
+console.log("Multiplicación:", multiplicar(4, 5));
+
+//  Reto 1: Calculadora básica //
+
+let num1 = Number(prompt("Ingrese el primer número:"));
+let num2 = Number(prompt("Ingrese el segundo número:"));
+let operacion = prompt("Ingrese la operación (+, -, *, /)");
+let resultado;
+
+if (operacion === "+") resultado = num1 + num2;
+else if (operacion === "-") resultado = num1 - num2;
+else if (operacion === "*") resultado = num1 * num2;
+else if (operacion === "/") resultado = num1 / num2;
+else resultado = "Operación no válida";
+
+alert("Resultado: " + resultado);
+//  Reto 2: Promedio de notas //
+// Arreglo con 5 calificaciones
+const calificaciones = [5.0, 4.2, 3.8, 4.5, 5.0];
+
+// Función para calcular el promedio
+function calcularPromedio(notas) {
+  let suma = 0;
+  
+  // Sumar todas las calificaciones
+  for (let i = 0; i < notas.length; i++) {
+    suma += notas[i];
+  }
+  
+  // Calcular el promedio
+  const promedio = suma / notas.length;
+  
+  return promedio;
+}
+// Calcular el promedio
+const promedio = calcularPromedio(calificaciones);
+
+//  Reto 3: Gestor de estudiantes //
+const estudiante = {
+  nombre: "Johan",
+  edad: 21,
+  materias: ["ESPAÑOL", "SOCIALES ", "FISICA"],
+  mostrarInfo() {
+    console.log(`Nombre: ${this.nombre}`);
+    console.log(`Edad: ${this.edad}`);
+    console.log(`Materias: ${this.materias.join(", ")}`);
+  }
+};
+estudiante.mostrarInfo();
+
+// Reto 4: Mayor y menor //
+function mayorMenor(arr) {
+  return {
+    mayor: Math.max(...arr),
+    menor: Math.min(...arr)
+  };
+}
+console.log("Mayor y menor:", mayorMenor([8, 3, 15, 2, 10]));
+
+// Reto 5: Ingreso de datos //
+
+let nombreU = prompt("Ingrese su nombre:");
+let edadU = prompt("Ingrese su edad:");
+let telefono = prompt("Ingrese su teléfono:");
+let peso = prompt("Ingrese su peso:");
+
+console.log(`Usuario: ${nombreU}, edad: ${edadU}, Teléfono: ${telefono}, Peso: ${peso}`);
+// 6. Conversión Implícita//
+// Ejercicio 1: Concatenación automática//
+let a1 = "10" + 5;
+console.log(a1);
+console.log(typeof a1);
+
+// Ejercicio 2: Operaciones aritméticas mixtas//
+let b1 = "20" - 5;
+let c1 = "10" * "2";
+let d1 = "50" / "5";
+console.log(b1, c1, d1);
+
+// Ejercicio 3: Comparaciones
+console.log(5 == "5");   
+console.log(5 === "5");  
+console.log(false == 0); 
+console.log(false === 0);
+
+// 7. Conversión Explícita
+
+// Ejercicio 4: De cadena a número// 
+let x = "123";
+let y = "45.6";
+let z = "Hola";
+
+console.log(Number(x));
+console.log(parseInt(y));
+console.log(parseFloat(y));
+console.log(Number(z));
+
+// Ejercicio 5: De número a cadena
+let num = 250;
+console.log(String(num));
+console.log(num.toString());
+
+
+
+
